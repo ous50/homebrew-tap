@@ -1,10 +1,10 @@
 cask "micago" do
   os macos: "Mac", linux: "Linux"
 
-  version "0.99.9"
-  sha256 arm:          "90a55d49ad9071bf294ae3cb2a3cac4f205df2b1b4417a906a22994d4e508fb8",
-         intel:        "90a55d49ad9071bf294ae3cb2a3cac4f205df2b1b4417a906a22994d4e508fb8",
-         x86_64_linux: "c989a9174f3d70c456f917ec85258fec5196b9ee2781e92e9a5112442363b4b6"
+  version "1.0.0"
+  sha256 arm:          "d4b1c13efcd799646458d0caa04a427ae82e0141ec219095a5be8bdd1b98ac5a",
+         intel:        "d4b1c13efcd799646458d0caa04a427ae82e0141ec219095a5be8bdd1b98ac5a",
+         x86_64_linux: "33a581eece03142728b915a1ce347bf928cadfebe3df939194956e91b8e0a557"
 
   on_macos do
     url "https://github.com/cinmou/micaGO/releases/download/v#{version}/micaGO-#{version}-#{os}.dmg"
