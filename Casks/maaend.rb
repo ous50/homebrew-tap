@@ -3,11 +3,11 @@ cask "maaend" do
   os macos: "macos", linux: "linux"
   downloaded_file_format = on_system_conditional macos: "dmg", linux: "tar.gz"
 
-  version "3.7.1"
-  sha256  arm:          "7d093f75cce87c6dc9e662a025669c7f6a2f7b92734e66da72459d920560eb61",
-          intel:        "f23bef8e0d14f8a2b28c0a7ad082f2cc5dd3fb0fcc97049abe88b9a77d530497",
-          arm64_linux:  "6a0ca35eb0e4492aea85b0c6b765b19bfca687c1615c10cf44b18f025e41d9b8",
-          x86_64_linux: "feba2fec347df9a6ae07d3454ee6f2d815e787266945fa59e527e6d04f9f9832"
+  version "3.8.0"
+  sha256  arm:          "167b59ee911ac3e0b5eb43c7541b53094591b959855fbb74f1e64b1d1c4eab2b",
+          intel:        "0acfe2cf0494e5c9d23312036ea41a7aeba0b8e34fb64173b9a4a0e07e129e9b",
+          arm64_linux:  "523a868a510c73428f855e25b42d8858e45f301568feca87851b4c8857c5032c",
+          x86_64_linux: "1f700dc99415f0c5458fd429133c944c86b047fc074b3700e18d534299665708"
 
   on_macos do
     app "MaaEnd.app"
